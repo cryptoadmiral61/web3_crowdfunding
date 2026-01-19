@@ -32,7 +32,7 @@ https://user-images.githubusercontent.com/71597829/212486961-09541fe8-738f-40f0-
 ## Installation
 
 1. Clone this repository.
-```$ git clone https://git@github.com:xtoshi999/web3_crowdfunding.git```
+```$ git clone https://git@github.com:cryptoadmiral61/web3_crowdfunding.git```
 
 
 2. Run `npm install` from inside the root directory.
