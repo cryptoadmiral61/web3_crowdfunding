@@ -7,8 +7,6 @@
 - In addition, got to express my creative UI and design using **Tailwind CSS** for quick styling implementation<br>
 
 
-🤩 To check out my smart contract code for this project: https://github.com/xtoshi999/web3_crowdfunding_server
-
 ## Project Screenshot
 ![crowd3d](https://user-images.githubusercontent.com/71597829/214969423-c18fd2bc-7630-43e2-87fb-758006ecbc5d.jpg)
 
@@ -57,6 +55,6 @@ $ npm run dev
 
 ## Author
 
-Nicholas Huynh [@xtoshi999](https://github.com/xtoshi999)
+Nicholas Huynh [@cryptoadmiral](https://github.com/cryptoadmiral61)
 
 ![Swag](http://ForTheBadge.com/images/badges/built-with-swag.svg)
